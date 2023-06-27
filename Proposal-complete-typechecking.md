@@ -8,3 +8,5 @@
 ref: `ProbablyOptionalProps`, `IsOptional`, `RequiredKeys`, `EntityData`, `RequiredEntityData`
 
 Instead of a complete new typescript API we could also add the possible to just Omit some keys when using repositories. But the EntityManager will still suffer and require user intervention
+
+We could have a rule like if there is something prefixed with `_` it is considered managed by the database (I don't like this but it's part of the possibilities)
